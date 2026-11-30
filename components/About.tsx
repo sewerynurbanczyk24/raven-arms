@@ -1,155 +1,67 @@
 export default function About() {
   return (
-    <section className="border-t border-zinc-900 bg-black overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 py-32">
+    <section className="py-24 bg-black">
+      <div className="container mx-auto px-6 max-w-5xl">
+        <div className="text-center">
+          <span className="text-red-600 uppercase tracking-[0.3em] text-sm font-semibold">
+            O Raven Arms
+          </span>
 
-        <div className="grid lg:grid-cols-2 gap-20 items-center">
+          <h2 className="mt-4 text-4xl md:text-5xl font-bold text-white">
+            Precyzja bez kompromisów.
+          </h2>
 
-          {/* LEWA STRONA */}
+          <div className="w-24 h-1 bg-red-600 mx-auto mt-6 rounded-full" />
 
-          <div>
-
-            <p className="uppercase tracking-[4px] text-red-600 text-sm">
-              About Raven Arms
-            </p>
-
-            <h2 className="mt-4 text-5xl lg:text-7xl font-black uppercase">
-              BORN FROM
-              <br />
-              PRECISION
-            </h2>
-
-            <div className="w-24 h-[2px] bg-red-600 mt-8" />
-
-            <p
-              className="
-                mt-10
-                text-xl
-                text-zinc-300
-                leading-relaxed
-              "
-            >
-              Raven Arms powstało na styku strzelectwa sportowego,
-              nowoczesnego wzornictwa i precyzyjnej obróbki CNC.
-            </p>
-
-            <p
-              className="
-                mt-8
-                text-zinc-500
-                leading-relaxed
-              "
-            >
-              Tworzymy komponenty zwiększające ergonomię,
-              szybkość obsługi i niezawodność najpopularniejszych
-              platform używanych przez wymagających strzelców.
-            </p>
-
-            <p
-              className="
-                mt-8
-                text-zinc-500
-                leading-relaxed
-              "
-            >
-              Wierzymy, że każdy detal ma znaczenie.
-              Każda linia, każde frezowanie i każdy gram materiału
-              powinny mieć swoje uzasadnienie.
-            </p>
-
-            <div className="grid grid-cols-3 gap-8 mt-16">
-
-              <div>
-                <div className="text-4xl font-black text-red-600">
-                  CNC
-                </div>
-
-                <div className="text-zinc-500 text-sm uppercase mt-2">
-                  Machining
-                </div>
-              </div>
-
-              <div>
-                <div className="text-4xl font-black text-red-600">
-                  7075
-                </div>
-
-                <div className="text-zinc-500 text-sm uppercase mt-2">
-                  Aluminium
-                </div>
-              </div>
-
-              <div>
-                <div className="text-4xl font-black text-red-600">
-                  PL
-                </div>
-
-                <div className="text-zinc-500 text-sm uppercase mt-2">
-                  Made in Poland
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-
-          {/* PRAWA STRONA */}
-
-          <div className="relative">
-
-            <div
-              className="
-                absolute
-                inset-0
-                bg-red-700/20
-                blur-[180px]
-              "
-            />
-
-            <img
-              src="/branding/raven-full-logo.png"
-              alt="Raven Arms"
-              className="
-                relative
-                z-10
-                mx-auto
-                max-w-xl
-              "
-            />
-
-          </div>
-
-        </div>
-
-        {/* MANIFEST */}
-
-        <div
-          className="
-            mt-32
-            border-t
-            border-zinc-900
-            pt-20
-          "
-        >
-
-          <p
-            className="
-              text-3xl
-              lg:text-5xl
-              font-black
-              uppercase
-              leading-tight
-              max-w-5xl
-            "
-          >
-            We don't build parts.
-            <span className="text-red-600">
-              {" "}We build confidence.
-            </span>
+          <p className="mt-8 text-lg text-gray-300 leading-relaxed max-w-3xl mx-auto">
+            W Raven Arms wierzymy, że doskonałość tkwi w detalach.
           </p>
 
+          <p className="mt-4 text-gray-400 leading-relaxed max-w-3xl mx-auto">
+            Tworzymy precyzyjnie obrabiane komponenty CNC dla strzelców,
+            którzy oczekują najwyższej jakości, niezawodności i wyjątkowego
+            wykończenia. Każdy produkt jest efektem połączenia nowoczesnej
+            technologii, inżynierskiej precyzji oraz pasji do perfekcji.
+          </p>
         </div>
 
+        <div className="grid md:grid-cols-4 gap-6 mt-16">
+          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
+            <h3 className="text-red-500 font-semibold mb-2">
+              CNC Precision
+            </h3>
+            <p className="text-gray-400 text-sm">
+              Produkcja oparta o nowoczesną obróbkę CNC.
+            </p>
+          </div>
+
+          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
+            <h3 className="text-red-500 font-semibold mb-2">
+              Premium Quality
+            </h3>
+            <p className="text-gray-400 text-sm">
+              Najwyższa jakość materiałów i wykonania.
+            </p>
+          </div>
+
+          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
+            <h3 className="text-red-500 font-semibold mb-2">
+              Functional Design
+            </h3>
+            <p className="text-gray-400 text-sm">
+              Projektowane z myślą o realnym użytkowaniu.
+            </p>
+          </div>
+
+          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
+            <h3 className="text-red-500 font-semibold mb-2">
+              Built to Perform
+            </h3>
+            <p className="text-gray-400 text-sm">
+              Niezawodność, ergonomia i trwałość.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   );
