@@ -9,7 +9,7 @@ export default function DealerPage() {
         <div className="max-w-7xl mx-auto px-6 py-24">
 
           <p className="uppercase tracking-[4px] text-red-600 text-sm">
-            Raven Arms Dealer Program
+            taki kurwa chuj
           </p>
 
           <h1 className="mt-6 text-6xl lg:text-8xl font-black uppercase">
