@@ -1,66 +1,114 @@
+import Image from "next/image";
+
 export default function About() {
   return (
-    <section className="py-24 bg-black">
-      <div className="container mx-auto px-6 max-w-5xl">
-        <div className="text-center">
-          <span className="text-red-600 uppercase tracking-[0.3em] text-sm font-semibold">
-            O Raven Arms
-          </span>
+    <section
+      id="about"
+      className="py-24 bg-black border-t border-zinc-900"
+    >
+      <div className="container mx-auto px-6 max-w-7xl">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
 
-          <h2 className="mt-4 text-4xl md:text-5xl font-bold text-white">
-            Precyzja bez kompromisów.
-          </h2>
+          {/* LEWA KOLUMNA */}
+          <div>
+            <span className="text-red-600 uppercase tracking-[0.35em] text-sm font-semibold">
+              About Raven Arms
+            </span>
 
-          <div className="w-24 h-1 bg-red-600 mx-auto mt-6 rounded-full" />
+            <h2 className="mt-6 text-5xl md:text-7xl font-black text-white leading-none">
+              BORN FROM
+              <br />
+              PRECISION
+            </h2>
 
-          <p className="mt-8 text-lg text-gray-300 leading-relaxed max-w-3xl mx-auto">
-            W Raven Arms wierzymy, że doskonałość tkwi w detalach.
-          </p>
+            <div className="w-24 h-1 bg-red-600 mt-8 rounded-full" />
 
-          <p className="mt-4 text-gray-400 leading-relaxed max-w-3xl mx-auto">
-            Tworzymy precyzyjnie obrabiane komponenty CNC dla strzelców,
-            którzy oczekują najwyższej jakości, niezawodności i wyjątkowego
-            wykończenia. Każdy produkt jest efektem połączenia nowoczesnej
-            technologii, inżynierskiej precyzji oraz pasji do perfekcji.
-          </p>
+            <p className="mt-10 text-2xl text-white leading-relaxed">
+              Raven Arms narodziło się z pasji do precyzji,
+              nowoczesnej inżynierii i bezkompromisowej jakości wykonania.
+            </p>
+
+            <p className="mt-8 text-gray-400 text-lg leading-relaxed">
+              Projektujemy i produkujemy komponenty, które poprawiają
+              ergonomię, funkcjonalność i komfort użytkowania.
+            </p>
+
+            <p className="mt-6 text-gray-400 text-lg leading-relaxed">
+              Łącząc nowoczesną obróbkę CNC z dbałością o najmniejsze detale,
+              tworzymy produkty dla użytkowników oczekujących najwyższej
+              jakości, trwałości i niezawodności.
+            </p>
+
+            <blockquote className="mt-12 border-l-2 border-red-600 pl-6">
+              <p className="text-white italic text-xl leading-relaxed">
+                „Każdy detal ma znaczenie. Każda linia, każde frezowanie i
+                każdy gram materiału powinny mieć swoje uzasadnienie.”
+              </p>
+            </blockquote>
+
+            <p className="mt-8 text-red-500 uppercase tracking-[0.3em] text-sm">
+              Founded in Poland • Built for Performance
+            </p>
+          </div>
+
+          {/* PRAWA KOLUMNA */}
+          <div className="relative">
+            <div className="absolute inset-0 bg-red-600/10 blur-3xl rounded-full" />
+
+            <Image
+              src="/images/about/raven-about.png"
+              alt="Raven Arms"
+              width={900}
+              height={900}
+              priority
+              className="relative z-10 w-full h-auto object-contain"
+            />
+          </div>
         </div>
 
-        <div className="grid md:grid-cols-4 gap-6 mt-16">
-          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
-            <h3 className="text-red-500 font-semibold mb-2">
-              CNC Precision
+        {/* KAFELKI */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-24">
+
+          <div className="border-t border-zinc-800 pt-6">
+            <h3 className="text-red-600 text-6xl font-black">
+              7075
             </h3>
-            <p className="text-gray-400 text-sm">
-              Produkcja oparta o nowoczesną obróbkę CNC.
+
+            <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
+              Aerospace Grade Aluminium
             </p>
           </div>
 
-          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
-            <h3 className="text-red-500 font-semibold mb-2">
-              Premium Quality
+          <div className="border-t border-zinc-800 pt-6">
+            <h3 className="text-red-600 text-6xl font-black">
+              CNC
             </h3>
-            <p className="text-gray-400 text-sm">
-              Najwyższa jakość materiałów i wykonania.
+
+            <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
+              Precision Machined
             </p>
           </div>
 
-          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
-            <h3 className="text-red-500 font-semibold mb-2">
-              Functional Design
+          <div className="border-t border-zinc-800 pt-6">
+            <h3 className="text-red-600 text-6xl font-black">
+              PL
             </h3>
-            <p className="text-gray-400 text-sm">
-              Projektowane z myślą o realnym użytkowaniu.
+
+            <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
+              Designed & Made In Poland
             </p>
           </div>
 
-          <div className="border border-zinc-800 bg-zinc-900/50 rounded-xl p-6 text-center">
-            <h3 className="text-red-500 font-semibold mb-2">
-              Built to Perform
+          <div className="border-t border-zinc-800 pt-6">
+            <h3 className="text-red-600 text-6xl font-black">
+              FIT
             </h3>
-            <p className="text-gray-400 text-sm">
-              Niezawodność, ergonomia i trwałość.
+
+            <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
+              Perfect Fit & Function
             </p>
           </div>
+
         </div>
       </div>
     </section>

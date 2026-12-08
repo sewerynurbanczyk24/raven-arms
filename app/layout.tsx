@@ -13,39 +13,92 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Raven Arms | Komponenty CNC klasy premium",
+  metadataBase: new URL("https://raven-arms.vercel.app"),
+
+  title: {
+    default: "Raven Arms | Precision CNC Components",
+    template: "%s | Raven Arms",
+  },
+
   description:
-    "Raven Arms projektuje i produkuje komponenty CNC klasy premium do platform AR15, PCC, pistoletów sportowych oraz strzelb.",
+    "Raven Arms designs and manufactures premium CNC-machined firearm components and accessories. Engineered for performance, precision and reliability. Designed and made in Poland.",
 
   keywords: [
     "Raven Arms",
-    "AR15",
-    "PCC",
-    "strzelectwo sportowe",
-    "komponenty CNC",
-    "charging handle",
+    "CNC components",
+    "CNC firearm accessories",
+    "precision machining",
+    "magwell",
     "trigger",
-    "tuning broni",
-    "akcesoria strzeleckie",
+    "charging handle",
+    "RIS rail",
+    "firearm accessories",
+    "competition accessories",
+    "precision engineering",
     "Made in Poland",
   ],
 
   authors: [
     {
       name: "Raven Arms",
+      url: "https://raven-arms.vercel.app",
     },
   ],
 
   creator: "Raven Arms",
+  publisher: "Raven Arms",
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 
   openGraph: {
-    title: "Raven Arms",
+    title: "Raven Arms | Precision CNC Components",
     description:
-      "Komponenty CNC klasy premium dla najbardziej wymagających strzelców.",
+      "Premium CNC-machined firearm components and accessories designed for performance, reliability and precision.",
+
+    url: "https://raven-arms.vercel.app",
+
     siteName: "Raven Arms",
-    locale: "pl_PL",
+
+    locale: "en_US",
+
     type: "website",
+
+    images: [
+      {
+        url: "/branding/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Raven Arms",
+      },
+    ],
   },
+
+  twitter: {
+    card: "summary_large_image",
+
+    title: "Raven Arms | Precision CNC Components",
+
+    description:
+      "Premium CNC-machined firearm components and accessories.",
+
+    images: ["/branding/og-image.jpg"],
+  },
+
+  alternates: {
+    canonical: "https://raven-arms.vercel.app",
+  },
+
+  category: "Manufacturing",
 };
 
 export default function RootLayout({
