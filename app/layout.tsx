@@ -29,13 +29,14 @@ export const metadata: Metadata = {
     "CNC firearm accessories",
     "precision machining",
     "magwell",
-    "trigger",
     "charging handle",
     "RIS rail",
     "firearm accessories",
     "competition accessories",
     "precision engineering",
     "Made in Poland",
+    "AR accessories",
+    "premium firearm components",
   ],
 
   authors: [
@@ -75,7 +76,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/branding/og-image.jpg",
+        url: "/branding/og-image.png",
         width: 1200,
         height: 630,
         alt: "Raven Arms",
@@ -91,7 +92,7 @@ export const metadata: Metadata = {
     description:
       "Premium CNC-machined firearm components and accessories.",
 
-    images: ["/branding/og-image.jpg"],
+    images: ["/branding/og-image.png"],
   },
 
   alternates: {
