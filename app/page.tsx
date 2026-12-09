@@ -9,31 +9,51 @@ import DealerProgram from "@/components/DealerProgram";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Raven Arms",
+  url: "https://raven-arms.vercel.app",
+  logo: "https://raven-arms.vercel.app/favicon.ico",
+  description:
+    "Premium CNC-machined firearm components and accessories designed and manufactured in Poland.",
+  address: {
+    "@type": "PostalAddress",
+    addressCountry: "PL",
+  },
+};
 
 export default function Home() {
   return (
-    <main className="bg-black text-white">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(organizationSchema),
+        }}
+      />
 
-      <Navbar />
+      <main className="bg-black text-white">
+        <Navbar />
 
-      <Hero />
+        <Hero />
 
-      <Platforms />
+        <Platforms />
 
-      <Products />
+        <Products />
 
-      <FeaturedProduct />
+        <FeaturedProduct />
 
-      <WhyRaven />
+        <WhyRaven />
 
-      <ProductsGallery />
+        <ProductsGallery />
 
-      <DealerProgram />
+        <DealerProgram />
 
-      <Contact />
+        <Contact />
 
-      <Footer />
-
-    </main>
+        <Footer />
+      </main>
+    </>
   );
 }
