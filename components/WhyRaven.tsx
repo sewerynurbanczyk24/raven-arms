@@ -12,42 +12,44 @@ export default function About() {
           {/* LEWA KOLUMNA */}
           <div>
             <span className="text-red-600 uppercase tracking-[0.35em] text-sm font-semibold">
-              About Raven Arms
+              O RAVEN ARMS
             </span>
 
             <h2 className="mt-6 text-5xl md:text-7xl font-black text-white leading-none">
-              BORN FROM
+              PRECYZJA
               <br />
-              PRECISION
+              BEZ
+              <br />
+              KOMPROMISÓW
             </h2>
 
             <div className="w-24 h-1 bg-red-600 mt-8 rounded-full" />
 
             <p className="mt-10 text-2xl text-white leading-relaxed">
-              Raven Arms narodziło się z pasji do precyzji,
-              nowoczesnej inżynierii i bezkompromisowej jakości wykonania.
+              Raven Arms to polska marka tworząca precyzyjne
+              komponenty i akcesoria obrabiane CNC.
             </p>
 
             <p className="mt-8 text-gray-400 text-lg leading-relaxed">
-              Projektujemy i produkujemy komponenty, które poprawiają
-              ergonomię, funkcjonalność i komfort użytkowania.
+              Projektujemy i produkujemy rozwiązania, które poprawiają
+              ergonomię, funkcjonalność oraz komfort użytkowania.
             </p>
 
             <p className="mt-6 text-gray-400 text-lg leading-relaxed">
               Łącząc nowoczesną obróbkę CNC z dbałością o najmniejsze detale,
-              tworzymy produkty dla użytkowników oczekujących najwyższej
-              jakości, trwałości i niezawodności.
+              tworzymy produkty dla wymagających użytkowników oczekujących
+              najwyższej jakości, trwałości i niezawodności.
             </p>
 
             <blockquote className="mt-12 border-l-2 border-red-600 pl-6">
               <p className="text-white italic text-xl leading-relaxed">
-                „Każdy detal ma znaczenie. Każda linia, każde frezowanie i
-                każdy gram materiału powinny mieć swoje uzasadnienie.”
+                „Każdy detal ma znaczenie. Każda linia, każde frezowanie
+                i każdy gram materiału powinny mieć swoje uzasadnienie.”
               </p>
             </blockquote>
 
             <p className="mt-8 text-red-500 uppercase tracking-[0.3em] text-sm">
-              Founded in Poland • Built for Performance
+              Projektowane w Polsce • Tworzone dla wymagających
             </p>
           </div>
 
@@ -75,7 +77,7 @@ export default function About() {
             </h3>
 
             <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
-              Aerospace Grade Aluminium
+              Aluminium 7075-T6
             </p>
           </div>
 
@@ -85,7 +87,7 @@ export default function About() {
             </h3>
 
             <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
-              Precision Machined
+              Precyzyjna Obróbka CNC
             </p>
           </div>
 
@@ -95,17 +97,17 @@ export default function About() {
             </h3>
 
             <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
-              Designed & Made In Poland
+              Projektowane i Produkowane w Polsce
             </p>
           </div>
 
           <div className="border-t border-zinc-800 pt-6">
             <h3 className="text-red-600 text-6xl font-black">
-              FIT
+              QA
             </h3>
 
             <p className="text-zinc-400 uppercase tracking-[0.15em] mt-4">
-              Perfect Fit & Function
+              Kontrola Jakości
             </p>
           </div>
 
